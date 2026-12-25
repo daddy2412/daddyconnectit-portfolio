@@ -25,7 +25,7 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a href="#top" class="brand" aria-label="DaddyConnectIT home">
-      <img src="assets/logo-icon.png" alt="DaddyConnectIT logo" class="brand-mark" width="34" height="34">
+      <img src="assets/logo-icon.png" alt="DaddyConnectIT logo" class="brand-mark" width="64" height="64">
       <span class="brand-name">daddyconnectit</span>
     </a>
     <nav class="site-nav" aria-label="Primary navigation">
@@ -300,26 +300,5 @@
 </footer>
 
 <script src="script.js"></script>
-<script>
-  // Accessible fallback for the mobile navigation if script.js does not already handle it.
-  (function () {
-    const toggle = document.getElementById('navToggle');
-    const menu = document.getElementById('mobileNav');
-    if (!toggle || !menu) return;
-    toggle.addEventListener('click', function () {
-      const isOpen = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!isOpen));
-      menu.classList.toggle('is-open', !isOpen);
-    });
-    menu.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        toggle.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('is-open');
-      });
-    });
-    const year = document.getElementById('year');
-    if (year) year.textContent = new Date().getFullYear();
-  }());
-</script>
 </body>
 </html>
