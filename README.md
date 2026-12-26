@@ -127,3 +127,6 @@ Missions terrain via WorkMarket (AVASO) pour Air Canada et clients GSB à traver
 - AWS Certified Cloud Practitioner
 
 Ce laboratoire personnel illustre ma spécialisation continue vers l'infrastructure IT et la cybersécurité, en complément de mon expertise en architecture cloud multi-plateforme et de mon expérience terrain en déploiement réseau.
+## Deployment
+
+This portfolio is deployed automatically to Cloudflare Workers from the main branch.
